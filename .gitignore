@@ -1,0 +1,11 @@
+node_modules/
+dist/
+*.log
+Assets/
+Packages/
+ProjectSettings/
+FortLite/
+FortLite/Library/
+FortLite/Logs/
+FortLite/Temp/
+FortLite/obj/
